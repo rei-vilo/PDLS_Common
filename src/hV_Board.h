@@ -7,8 +7,8 @@
 ///
 /// * Edition: Advanced
 ///
-/// @date 21 Oct 2026
-/// @version 1011
+/// @date 21 Dec 2026
+/// @version 1013
 ///
 /// @copyright (c) Pervasive Displays Inc., 2021-2026
 /// @copyright (c) Etigues, 2010-2026
@@ -59,7 +59,7 @@
 ///
 /// @brief Library release number
 ///
-#define hV_BOARD_RELEASE 1011
+#define hV_BOARD_RELEASE 1013
 
 // Objects
 //
@@ -86,11 +86,11 @@ class hV_Board
     /// @brief Initialisation
     /// @param board board configuration
     /// @param family screen family, default = FAMILY_SMALL
-    /// @param delayCS delay for /CS, default = 50 ms
+    /// @param delayCS delay for /CS, default = 50 µs
     /// @note Typical values are
-    /// + FAMILY_SMALL and 0 ms
-    /// + FAMILY_MEDIUM and 50 ms
-    /// + FAMILY_LARGE and 50 ms
+    /// + FAMILY_SMALL and 0 µs
+    /// + FAMILY_MEDIUM and 50 µs
+    /// + FAMILY_LARGE and 50 µs
     ///
     void b_begin(pins_t board, uint8_t family = FAMILY_SMALL, uint16_t delayCS = 50);
 

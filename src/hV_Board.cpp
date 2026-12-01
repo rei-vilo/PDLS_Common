@@ -24,6 +24,7 @@
 // Release 1002: Added extra delays before commands
 // Release 1003: Added support for BWRY large screens
 // Release 1011: Improved trace granularity
+// Release 1013: Improved stability
 //
 
 // Library header
@@ -129,7 +130,7 @@ void hV_Board::b_resume()
         }
         if (b_pin.cardDetect != NOT_CONNECTED) // generic
         {
-            hV_HAL_GPIO_define(b_pin.cardCS, INPUT);
+            hV_HAL_GPIO_define(b_pin.cardDetect, INPUT);
         }
 
         if (b_pin.scope == BOARD_EXT4)
